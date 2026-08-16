@@ -12,8 +12,9 @@ const navItems = [
 
 const logo = `
   <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-    <rect x="1" y="1" width="38" height="38" fill="#F5FF53" stroke="#101010" stroke-width="2"/>
-    <path fill="#101010" d="m8 30 8.3-21h6.9L32 30h-6.6l-1.2-3.5h-9.1L13.8 30H8Zm8.8-8.5h5.7l-2.8-8-2.9 8Z"/>
+    <circle cx="20" cy="20" r="18" fill="#8F9CFF"/>
+    <circle cx="15" cy="14" r="10" fill="#fff" opacity=".28"/>
+    <path fill="#17203A" d="m8 30 8.3-21h6.9L32 30h-6.6l-1.2-3.5h-9.1L13.8 30H8Zm8.8-8.5h5.7l-2.8-8-2.9 8Z"/>
   </svg>`;
 
 const header = document.querySelector("[data-site-header]");
