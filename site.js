@@ -12,9 +12,8 @@ const navItems = [
 
 const logo = `
   <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-    <circle cx="20" cy="20" r="18" fill="#8F9CFF"/>
-    <circle cx="15" cy="14" r="10" fill="#fff" opacity=".28"/>
-    <path fill="#17203A" d="m8 30 8.3-21h6.9L32 30h-6.6l-1.2-3.5h-9.1L13.8 30H8Zm8.8-8.5h5.7l-2.8-8-2.9 8Z"/>
+    <circle cx="20" cy="20" r="18" fill="#3159D9"/>
+    <path fill="#fff" d="m8 30 8.3-21h6.9L32 30h-6.6l-1.2-3.5h-9.1L13.8 30H8Zm8.8-8.5h5.7l-2.8-8-2.9 8Z"/>
   </svg>`;
 
 const header = document.querySelector("[data-site-header]");
@@ -30,8 +29,7 @@ if (header) {
           <a class="nav-apply" href="${pathPrefix}apply/" ${page === "apply" ? 'aria-current="page"' : ""}>Apply</a>
         </nav>
       </div>
-    </header>
-    <div class="signal-bar" aria-hidden="true"><div>FREE TO ENTER <b>✦</b> HIGH SCHOOL BUILDERS <b>✦</b> RESPONSIBLE AI <b>✦</b> REAL PROBLEMS <b>✦</b> FREE TO ENTER <b>✦</b> HIGH SCHOOL BUILDERS <b>✦</b> RESPONSIBLE AI <b>✦</b> REAL PROBLEMS</div></div>`;
+    </header>`;
 }
 
 const pageCodes = {home:"AIX—00",challenge:"AIX—01",mission:"AIX—02",about:"AIX—03",events:"AIX—04",apply:"AIX—05",support:"AIX—06"};
